@@ -1,6 +1,6 @@
 # Charm - Simple Tasks
 
-Running with **Meteor 3.6.2 with Rspack 2** and Node 26.
+Running with **Meteor 3.6.3 with Rspack 2** and Node 26.
 Built with the CHARM (Chakra-UI, React, Meteor) stack.
 
 Deployed to Galaxy: https://simpletasks2.meteorapp.com/
