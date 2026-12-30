@@ -1,6 +1,6 @@
 # Charm - Simple Tasks
 
-Running with **Meteor 3.6.4 with Rspack 2** and Node 26.
+Running with **Meteor 3.6.5-beta.0 with Rspack 2** and Node 26.
 Built with the CHARM (Chakra-UI, React, Meteor) stack.
 
 Deployed to Galaxy: https://simpletasks2.meteorapp.com/
@@ -68,6 +68,9 @@ meteor reset --db
 ```
 
 ### Deploy to Galaxy with free MongoDB
+
+The default driver in this beta requires MongoDB 4.4 or newer. If your sandbox uses MongoDB 4.2, run `meteor add npm-mongo-legacy@=7.0.0` before deploying. The legacy driver requires a standard `mongodb://` connection string.
+
 ```bash
 meteor deploy <select a subdomain>.meteorapp.com --free --mongo
 ```
